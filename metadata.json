@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Advisory — Lead Registration & Razorpay Checkout",
+  "description": "Production-ready lead registration platform with server-verified ₹499 INR Razorpay Standard Checkout and MongoDB persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
